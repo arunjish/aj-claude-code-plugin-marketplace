@@ -1,0 +1,9 @@
+{
+  "name": "focus-on-claude",
+  "description": "Pauses media playback and brings the terminal/IDE to foreground when Claude needs user input",
+  "version": "1.0.0",
+  "author": {
+    "name": "Arunjishnu"
+  },
+  "homepage": "https://github.com/arunjishnu/focus-on-claude-plugin"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "aj-claude-code-plugin-marketplace",
+  "owner": {
+    "name": "Arunjishnu"
+  },
+  "metadata": {
+    "description": "Plugins to enhance Claude Code focus and productivity",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "focus-on-claude",
+      "source": "./plugins/focus-on-claude",
+      "description": "Pauses media playback and brings the terminal/IDE to foreground when Claude needs user input",
+      "version": "1.0.0",
+      "author": {
+        "name": "Arunjishnu"
+      },
+      "keywords": ["focus", "media", "productivity", "macos"],
+      "category": "productivity",
+      "tags": ["media-control", "focus", "notifications"]
+    },
+    {
+      "name": "psql-to-mcp",
+      "source": "./plugins/psql-to-mcp",
+      "description": "Blocks psql Bash commands and redirects to postgres MCP servers",
+      "version": "1.0.0",
+      "author": {
+        "name": "Arunjishnu"
+      },
+      "keywords": ["postgres", "psql", "mcp", "database"],
+      "category": "database",
+      "tags": ["postgres", "security", "mcp"]
+    }
+  ]
+}
